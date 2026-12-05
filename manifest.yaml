@@ -1,0 +1,10 @@
+id: texasclock
+name: Texas Clock
+summary: Texas time and city weather
+desc: "Texas clock and current weather for Census cities above 200,000 people, plus Denison and Gunter."
+author: Dendrdd
+refresh_interval_seconds: 60
+app_id: 941de023-c5a9-46ae-9498-062fd3543204
+network_hosts:
+  - api.weather.gov
+
