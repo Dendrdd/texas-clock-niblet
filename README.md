@@ -1,26 +1,25 @@
 # Texas Clock for Niblet
 
-A Texas-themed clock for Niblet displays. The app is being rebuilt as a native Niblet project for the 64×32 pixel display and will be submitted to the Niblet public app catalog after local validation and review.
+A 64×32 Texas clock with the city name featured prominently, Central Time, and current weather.
 
-## Planned display
+## Display
 
-- Central Time (America/Chicago)
-- Texas silhouette with a clear, readable clock
-- Rotating current weather for Houston, San Antonio, Dallas, Fort Worth, Austin, Denison, and Gunter
-- Public National Weather Service observations, with graceful fallback when a station has no recent report
+- The Texas silhouette is removed.
+- City names are shown in larger text; long names use two lines.
+- Time and temperature are kept small so the city is the focus.
+- The app rotates through 17 Texas cities with populations of at least 200,000 in Census Vintage 2025, plus Denison and Gunter as custom picks.
+- It changes cities once per minute and requests weather from the U.S. National Weather Service.
 
-## Project status
+## Validate and preview
 
-This repository is the public source-code home for the Niblet port. The original Tidbyt/Pixlet implementation is preserved in [the original community pull request](https://github.com/tidbyt/community/pull/3300) for reference; it is not the Niblet implementation.
+niblet apps validate .
+niblet apps preview . -o preview.webp
 
-The Niblet version will be built and checked locally with the official Niblet CLI before it is uploaded and submitted for catalog review. A public GitHub repository alone does not publish an app to the Niblet catalog.
+## Publish updates
 
-## Development and publishing
+niblet apps push .
+niblet apps submit . --public
+niblet apps status .
 
-Follow the official [Niblet developer documentation](https://docs.heyniblet.com/), especially the [Quickstart](https://docs.heyniblet.com/quickstart) and [review process](https://docs.heyniblet.com/publish/review-process).
+The public catalog listing updates after Niblet approves the submitted revision. A public GitHub repository alone does not publish an app.
 
-Keep credentials, tokens, Wi-Fi details, and other private data out of this repository.
-
-## Attribution and data
-
-Weather data is intended to come from the U.S. National Weather Service. This independent community app is not affiliated with or endorsed by NOAA or the NWS.
